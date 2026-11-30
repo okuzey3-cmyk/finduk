@@ -118,3 +118,10 @@
 - Robot tarafı: yalnızca KISILIK komut cümlesi (sinemaMi aynı, 42 kelime). Süslü parantez farkı değişmedi.
 - Nasıl denenir: bir filmi "izledim" de, sonra "Finduk, en çok müziği aklımda kaldı, beni mutlu etti, herkese öneririm". Gerçek Chromium + sahte verilerle denendi (internet yoktu); gerçek telefon/robot denenmedi.
 - Önerilen: `dugme|İzledim` gibi büyük İ ile başlayan yazılarda eşleştirme zayıf; ayrı bir günde ele alınabilir.
+
+## 2026-11-30
+- Güvenlik düzeltmesi: `dugme` komutu artık düğmenin kendi yazısını da denetliyor; raftaki çarpı, notları silme, geçmişi unutturma, yeni sohbet, yedek yükleme/alma, aktarma, paylaşma ve takvim düğmelerine basamaz (önceden "notlar" ya da büyük harfle "SİL" gibi sözlerle basılabiliyordu). Büyük İ içeren yazıların eşleşmemesi de giderildi (28 Kasım önerisi).
+- Yeni komutlar: `inciler|ac` / `inciler|kapat` (Az bilinen inciler modu), `ruh|kapat`. `ruh|...` aynı ruh hali tekrar istenince seçimi kaldırmak yerine yeni bilet getiriyor. Durumda seçili ruh hali ve inciler modu görünür.
+- Robot tarafı: yalnızca KISILIK komut cümlesi ve sinemaMi (42 → 43 kelime: az bilinen; döngü 43). Süslü parantez farkı değişmedi (6).
+- Nasıl denenir: "Finduk, az bilinen incileri aç, gülmek istiyorum". Gerçek Chromium + sahte verilerle denendi (internet yoktu); gerçek telefon/robot denenmedi.
+- Not: 29 Kasım Pazar günü için günlükte büyük güncelleme kaydı yok. Önerilen: `favori` / `izlerim` komutları zaten listedeki yapımda tekrar söylenince listeden çıkarıyor; ayrı bir günde ele alınabilir.
