@@ -125,3 +125,9 @@
 - Robot tarafı: yalnızca KISILIK komut cümlesi ve sinemaMi (42 → 43 kelime: az bilinen; döngü 43). Süslü parantez farkı değişmedi (6).
 - Nasıl denenir: "Finduk, az bilinen incileri aç, gülmek istiyorum". Gerçek Chromium + sahte verilerle denendi (internet yoktu); gerçek telefon/robot denenmedi.
 - Not: 29 Kasım Pazar günü için günlükte büyük güncelleme kaydı yok. Önerilen: `favori` / `izlerim` komutları zaten listedeki yapımda tekrar söylenince listeden çıkarıyor; ayrı bir günde ele alınabilir.
+
+## 2026-12-01
+- Hata düzeltme (30 Kasım önerisi): `favori` ve `izlerim` artık yalnızca ekler; yapım zaten listedeyse "zaten listede" der, çıkarmaz. `dugme` de listedeki yapımın bu düğmelerine basamaz. Listeden çıkarmayı kullanıcı kendisi yapar.
+- Durum bilgisi: açık yapımın favorilerde / izlenecek listesinde / izlenenlerde olup olmadığı Finduk'a bildirilir.
+- Robot tarafı: yalnızca KISILIK komut cümlesi (sinemaMi aynı, 43 kelime). Süslü parantez farkı değişmedi.
+- Nasıl denenir: bir film açıkken iki kez "Finduk, bunu favorilerime ekle", sonra "Bu film listemde mi?". Gerçek Chromium + sahte film verisiyle denendi (internet yoktu); gerçek telefon/robot denenmedi.
