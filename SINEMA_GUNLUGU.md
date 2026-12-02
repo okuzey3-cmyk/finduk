@@ -131,3 +131,8 @@
 - Durum bilgisi: açık yapımın favorilerde / izlenecek listesinde / izlenenlerde olup olmadığı Finduk'a bildirilir.
 - Robot tarafı: yalnızca KISILIK komut cümlesi (sinemaMi aynı, 43 kelime). Süslü parantez farkı değişmedi.
 - Nasıl denenir: bir film açıkken iki kez "Finduk, bunu favorilerime ekle", sonra "Bu film listemde mi?". Gerçek Chromium + sahte film verisiyle denendi (internet yoktu); gerçek telefon/robot denenmedi.
+
+## 2026-12-02
+- Durum bilgisi: Sahne ekranında seçilebilir kategoriler (Tiyatro, Konser, Stand-up, Festival, Çocuk) ve şehirler artık Finduk'a bildirilir; Rafım'daki filmler numaralı listelenir (`rafsec|N` doğru filmi açsın diye). Yeni komut yok, mevcut komutlar sağlamlaştı.
+- Robot tarafı: yalnızca KISILIK komut cümleleri (sahnesec ve rafsec açıklamaları); sinemaMi aynı, 43 kelime. Süslü parantez farkı değişmedi (6).
+- Nasıl denenir: "Finduk, Sahne'yi aç, hangi şehirler var? Stand-up İzmir seç" ya da "Rafımdaki üçüncü filmi aç". Gerçek Chromium ile Sahne durum metni denendi (internet yoktu); raf boştu, gerçek telefon/robot denenmedi.
