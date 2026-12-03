@@ -136,3 +136,8 @@
 - Durum bilgisi: Sahne ekranında seçilebilir kategoriler (Tiyatro, Konser, Stand-up, Festival, Çocuk) ve şehirler artık Finduk'a bildirilir; Rafım'daki filmler numaralı listelenir (`rafsec|N` doğru filmi açsın diye). Yeni komut yok, mevcut komutlar sağlamlaştı.
 - Robot tarafı: yalnızca KISILIK komut cümleleri (sahnesec ve rafsec açıklamaları); sinemaMi aynı, 43 kelime. Süslü parantez farkı değişmedi (6).
 - Nasıl denenir: "Finduk, Sahne'yi aç, hangi şehirler var? Stand-up İzmir seç" ya da "Rafımdaki üçüncü filmi aç". Gerçek Chromium ile Sahne durum metni denendi (internet yoktu); raf boştu, gerçek telefon/robot denenmedi.
+
+## 2026-12-03
+- Durum bilgisi: uygulamanın ekranda kısa süre gösterdiği uyarı yazıları (son 1 dakika, en fazla 3) Finduk'a bildirilir; böylece bir şey neden olmadı diye sorulunca cevaplayabilir. Yeni komut yok.
+- Robot tarafı: yalnızca KISILIK cümlesi ve sinemaMi (43 → 45 kelime: uyari, ne yazdi; döngü 45). Süslü parantez farkı değişmedi (6).
+- Nasıl denenir: "Finduk, bunu favorilerime ekle" (zaten listedeyken), sonra "Uygulama ne uyarı verdi?". Gerçek Chromium ile deneme uyarısı denendi (internet yoktu); gerçek telefon/robot denenmedi.
