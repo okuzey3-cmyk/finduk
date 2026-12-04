@@ -141,3 +141,8 @@
 - Durum bilgisi: uygulamanın ekranda kısa süre gösterdiği uyarı yazıları (son 1 dakika, en fazla 3) Finduk'a bildirilir; böylece bir şey neden olmadı diye sorulunca cevaplayabilir. Yeni komut yok.
 - Robot tarafı: yalnızca KISILIK cümlesi ve sinemaMi (43 → 45 kelime: uyari, ne yazdi; döngü 45). Süslü parantez farkı değişmedi (6).
 - Nasıl denenir: "Finduk, bunu favorilerime ekle" (zaten listedeyken), sonra "Uygulama ne uyarı verdi?". Gerçek Chromium ile deneme uyarısı denendi (internet yoktu); gerçek telefon/robot denenmedi.
+
+## 2026-12-04
+- Yeni komut: `kadifekart|2` / `kadifekart|Amelie` (Kadife'nin sohbette en son gösterdiği film kartlarından birini açar). Durumda bu kartlar numaralı olarak Finduk'a bildirilir.
+- Robot tarafı: yalnızca KISILIK komut cümlesi (sinemaMi aynı, 45 kelime; "kadife" zaten var). Süslü parantez farkı değişmedi (6).
+- Nasıl denenir: Kadife film önerince "Finduk, Kadife'nin önerdiği ikinci filmi aç". Gerçek Chromium + sahte kartlarla denendi (internet yoktu); gerçek telefon/robot denenmedi.
