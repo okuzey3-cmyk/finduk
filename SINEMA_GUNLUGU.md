@@ -146,3 +146,8 @@
 - Yeni komut: `kadifekart|2` / `kadifekart|Amelie` (Kadife'nin sohbette en son gösterdiği film kartlarından birini açar). Durumda bu kartlar numaralı olarak Finduk'a bildirilir.
 - Robot tarafı: yalnızca KISILIK komut cümlesi (sinemaMi aynı, 45 kelime; "kadife" zaten var). Süslü parantez farkı değişmedi (6).
 - Nasıl denenir: Kadife film önerince "Finduk, Kadife'nin önerdiği ikinci filmi aç". Gerçek Chromium + sahte kartlarla denendi (internet yoktu); gerçek telefon/robot denenmedi.
+
+## 2026-12-05
+- Yeni komut: `yorumsitesi|imdb` / `|beyazperde` / `|letterboxd` (açık biletteki yorum sitesi düğmesini parlatır; siteyi kullanıcı dokunarak açar). Durumda açık yapımın film/dizi bilgisi, türleri ve yorum siteleri bildirilir.
+- Robot tarafı: yalnızca KISILIK komut cümlesi (sinemaMi aynı, 45 kelime). Süslü parantez farkı değişmedi.
+- Nasıl denenir: bir film açıkken "Finduk, bu ne tür bir film?" ya da "Letterboxd yorumlarını göster". Gerçek Chromium + sahte film verisiyle denendi (internet yoktu); gerçek telefon/robot denenmedi.
