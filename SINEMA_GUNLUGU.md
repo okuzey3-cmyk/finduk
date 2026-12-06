@@ -151,3 +151,9 @@
 - Yeni komut: `yorumsitesi|imdb` / `|beyazperde` / `|letterboxd` (açık biletteki yorum sitesi düğmesini parlatır; siteyi kullanıcı dokunarak açar). Durumda açık yapımın film/dizi bilgisi, türleri ve yorum siteleri bildirilir.
 - Robot tarafı: yalnızca KISILIK komut cümlesi (sinemaMi aynı, 45 kelime). Süslü parantez farkı değişmedi.
 - Nasıl denenir: bir film açıkken "Finduk, bu ne tür bir film?" ya da "Letterboxd yorumlarını göster". Gerçek Chromium + sahte film verisiyle denendi (internet yoktu); gerçek telefon/robot denenmedi.
+
+## 2026-12-06 — BÜYÜK GÜNCELLEME (Dizi takibi, film müziği, spoiler koruması)
+- Yeni komutlar: `devam|1` / `devam|Dark` (kaldığın dizinin biletini açar), `takipac|1` / `takipac|Dune` (takipteki yapımı açar), `muzik|spotify` (film gecesi menüsünü açıp müzik düğmesini parlatır; TV modunda açar). İlerleme ve takip kayıtlarına yazılmaz.
+- Durum: kalınan diziler (sezon/bölüm), takipteki yapımlar, ajanda tarihleri. Düzeltme: Kadife'nin bulanık (açılmamış) spoiler yazıları artık Finduk'a gitmiyor.
+- Robot: yalnızca KISILIK komut cümlesi ve sinemaMi (45 → 49: sezon, bolumde, soundtrack, kaldigim). Süslü parantez farkı değişmedi (6).
+- Nasıl denenir: "Finduk, hangi bölümde kaldığım dizi vardı?", "Dark'ı aç", "Bu filmin müziğini Spotify'da göster". Chromium + sahte verilerle denendi (internet yoktu); gerçek telefon/TV/robot denenmedi.
