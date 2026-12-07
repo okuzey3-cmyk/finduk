@@ -157,3 +157,8 @@
 - Durum: kalınan diziler (sezon/bölüm), takipteki yapımlar, ajanda tarihleri. Düzeltme: Kadife'nin bulanık (açılmamış) spoiler yazıları artık Finduk'a gitmiyor.
 - Robot: yalnızca KISILIK komut cümlesi ve sinemaMi (45 → 49: sezon, bolumde, soundtrack, kaldigim). Süslü parantez farkı değişmedi (6).
 - Nasıl denenir: "Finduk, hangi bölümde kaldığım dizi vardı?", "Dark'ı aç", "Bu filmin müziğini Spotify'da göster". Chromium + sahte verilerle denendi (internet yoktu); gerçek telefon/TV/robot denenmedi.
+
+## 2026-12-07
+- Durum bilgisi: `kadifeayar` ile Kadife ayarları açıkken Kadife'nin kayıtlı eski sohbet özetleri (en son 2, kısaltılmış) da Finduk'a bildirilir; böylece "Kadife benim hakkımda neler biliyor?" sorusu hem zevk notlarını hem eski sohbetleri kapsar. Yeni komut yok, sadece okuma; veriye dokunulmaz.
+- Robot tarafı: yalnızca KISILIK'taki kadifeayar cümlesi (sinemaMi aynı, 49 kelime). Süslü parantez farkı değişmedi (6).
+- Nasıl denenir: "Finduk, Kadife ayarlarını aç; benim hakkımda ne biliyor?". Yalnızca sözdizimi node ile denendi (internet/telefon yok); gerçek telefon/robot denenmedi.
