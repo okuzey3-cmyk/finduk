@@ -162,3 +162,8 @@
 - Durum bilgisi: `kadifeayar` ile Kadife ayarları açıkken Kadife'nin kayıtlı eski sohbet özetleri (en son 2, kısaltılmış) da Finduk'a bildirilir; böylece "Kadife benim hakkımda neler biliyor?" sorusu hem zevk notlarını hem eski sohbetleri kapsar. Yeni komut yok, sadece okuma; veriye dokunulmaz.
 - Robot tarafı: yalnızca KISILIK'taki kadifeayar cümlesi (sinemaMi aynı, 49 kelime). Süslü parantez farkı değişmedi (6).
 - Nasıl denenir: "Finduk, Kadife ayarlarını aç; benim hakkımda ne biliyor?". Yalnızca sözdizimi node ile denendi (internet/telefon yok); gerçek telefon/robot denenmedi.
+
+## 2026-12-08
+- Durum bilgisi: açık biletin "nereden açıldığı" (ekrandaki şerit başlığı: Kadife çekti, raftan, arama sonuçları, yakında vizyonda, puan düellosu vb.) Finduk'a bildirilir. Yeni komut yok, sadece okuma; veriye dokunulmaz.
+- Robot tarafı: yalnızca KISILIK cümlesi (sinemaMi aynı, 49 kelime). Süslü parantez farkı değişmedi (6).
+- Nasıl denenir: "Finduk, Kadife'nin önerdiği ikinci filmi aç", sonra "Bu filmi nereden buldun?". Chromium + sahte bilet ile durum metni denendi (internet yoktu); gerçek telefon/robot denenmedi.
