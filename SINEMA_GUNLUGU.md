@@ -167,3 +167,8 @@
 - Durum bilgisi: açık biletin "nereden açıldığı" (ekrandaki şerit başlığı: Kadife çekti, raftan, arama sonuçları, yakında vizyonda, puan düellosu vb.) Finduk'a bildirilir. Yeni komut yok, sadece okuma; veriye dokunulmaz.
 - Robot tarafı: yalnızca KISILIK cümlesi (sinemaMi aynı, 49 kelime). Süslü parantez farkı değişmedi (6).
 - Nasıl denenir: "Finduk, Kadife'nin önerdiği ikinci filmi aç", sonra "Bu filmi nereden buldun?". Chromium + sahte bilet ile durum metni denendi (internet yoktu); gerçek telefon/robot denenmedi.
+
+## 2026-12-09
+- Durum bilgisi: açık yapımın izleyici yorumu bölümü boşsa Finduk artık nedenini bilir ("yorumlar yükleniyor" ya da "TMDb'de henüz yorum yazılmamış"); önceden hiçbir şey bildirilmiyordu ve Finduk yorum olup olmadığını tahmin etmek zorundaydı. Yeni komut yok, sadece okuma; veriye dokunulmaz.
+- Robot tarafı: yalnızca KISILIK'taki `yorum` cümlesi (sinemaMi aynı, 49 kelime). Süslü parantez farkı değişmedi (6).
+- Nasıl denenir: yeni çıkmış, yorumu olmayan bir film aç, "Finduk, bu filme ne demişler?". Yalnızca sözdizimi node ile denendi (internet/telefon yok); gerçek telefon/robot denenmedi.
