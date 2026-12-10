@@ -172,3 +172,8 @@
 - Durum bilgisi: açık yapımın izleyici yorumu bölümü boşsa Finduk artık nedenini bilir ("yorumlar yükleniyor" ya da "TMDb'de henüz yorum yazılmamış"); önceden hiçbir şey bildirilmiyordu ve Finduk yorum olup olmadığını tahmin etmek zorundaydı. Yeni komut yok, sadece okuma; veriye dokunulmaz.
 - Robot tarafı: yalnızca KISILIK'taki `yorum` cümlesi (sinemaMi aynı, 49 kelime). Süslü parantez farkı değişmedi (6).
 - Nasıl denenir: yeni çıkmış, yorumu olmayan bir film aç, "Finduk, bu filme ne demişler?". Yalnızca sözdizimi node ile denendi (internet/telefon yok); gerçek telefon/robot denenmedi.
+
+## 2026-12-10
+- Yeni komutlar: `senaryo` / `senaryo|2` / `senaryo|Kötü adam kazansın` / `senaryo|1` (açık filmde Yönetmen Koltuğu oyunu: değişikliği ve sahne yönünü seçer), `mekan` / `mekan|2` (açık filmin çekim yerlerini arar, 2. yerin harita düğmesini parlatır; konum istemez). Kayıtlı hikâye 20'yi doldurduysa son seçimi kullanıcıya bırakır.
+- Durum bilgisi: senaryo seçenekleri, sahne metni ve çekim yerleri Finduk'a bildirilir (önceden "Film gecesi menüsü" diye yarım gidiyordu). Robot: KISILIK cümlesi ve sinemaMi (49 → 53, döngü 53); süslü parantez farkı değişmedi (6).
+- Nasıl denenir: bir film açıkken "Finduk, bu film nerede çekilmiş?" ya da "Bu filmin senaryosunu değiştirelim, kötü adam kazansın". Chromium + sahte Kadife/mekân cevaplarıyla denendi; gerçek internet, telefon, TV ve robot denenmedi.
