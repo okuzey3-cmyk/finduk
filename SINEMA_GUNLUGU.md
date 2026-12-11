@@ -177,3 +177,9 @@
 - Yeni komutlar: `senaryo` / `senaryo|2` / `senaryo|Kötü adam kazansın` / `senaryo|1` (açık filmde Yönetmen Koltuğu oyunu: değişikliği ve sahne yönünü seçer), `mekan` / `mekan|2` (açık filmin çekim yerlerini arar, 2. yerin harita düğmesini parlatır; konum istemez). Kayıtlı hikâye 20'yi doldurduysa son seçimi kullanıcıya bırakır.
 - Durum bilgisi: senaryo seçenekleri, sahne metni ve çekim yerleri Finduk'a bildirilir (önceden "Film gecesi menüsü" diye yarım gidiyordu). Robot: KISILIK cümlesi ve sinemaMi (49 → 53, döngü 53); süslü parantez farkı değişmedi (6).
 - Nasıl denenir: bir film açıkken "Finduk, bu film nerede çekilmiş?" ya da "Bu filmin senaryosunu değiştirelim, kötü adam kazansın". Chromium + sahte Kadife/mekân cevaplarıyla denendi; gerçek internet, telefon, TV ve robot denenmedi.
+
+## 2026-12-11
+- Yeni komut: `atmosfer` (açık filmin Atmosfer ışık ekranını açar; telefon ekranı afişin rengiyle yanar), `atmosfer|basla` (film modu), `atmosfer|giris` / `atmosfer|film` / `atmosfer|isik`. `kapat` bu ekranı artık kendi düğmesiyle kapatır (zamanlayıcı ve "ekran açık kalsın" kilidi de bırakılır).
+- Durum bilgisi: ışık ekranının hangi aşamada olduğu durum metninin başında bildirilir (uzun metinde kesilmesin).
+- Robot tarafı: yalnızca KISILIK komut cümlesi ve sinemaMi (53 → 55: atmosfer, isik; döngü 55). Süslü parantez farkı değişmedi (6).
+- Nasıl denenir: bir film açıkken "Finduk, film modunu başlat", sonra "Finduk, ışıkları aç". Chromium + sahte film ile denendi (internet yoktu); gerçek telefon/robot denenmedi.
