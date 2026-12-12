@@ -183,3 +183,8 @@
 - Durum bilgisi: ışık ekranının hangi aşamada olduğu durum metninin başında bildirilir (uzun metinde kesilmesin).
 - Robot tarafı: yalnızca KISILIK komut cümlesi ve sinemaMi (53 → 55: atmosfer, isik; döngü 55). Süslü parantez farkı değişmedi (6).
 - Nasıl denenir: bir film açıkken "Finduk, film modunu başlat", sonra "Finduk, ışıkları aç". Chromium + sahte film ile denendi (internet yoktu); gerçek telefon/robot denenmedi.
+
+## 2026-12-12
+- Durum bilgisi: Rafım'daki yapımlar numaralı listelenirken kullanıcının verdiği puan da bildirilir (örn. "2) Amelie (★4 puanın)"). Yeni komut yok, sadece okuma; veriye dokunulmaz.
+- Robot tarafı: değişiklik yok (yalnızca uygulama güncellendi; derleme gerekmedi).
+- Nasıl denenir: Rafım'da İzlenenler sekmesini aç, "Finduk, en yüksek puan verdiğim film hangisi?". Chromium ile durum kod parçası sahte raf ile denendi (internet yoktu); gerçek telefon/robot denenmedi.
