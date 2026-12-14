@@ -188,3 +188,9 @@
 - Durum bilgisi: Rafım'daki yapımlar numaralı listelenirken kullanıcının verdiği puan da bildirilir (örn. "2) Amelie (★4 puanın)"). Yeni komut yok, sadece okuma; veriye dokunulmaz.
 - Robot tarafı: değişiklik yok (yalnızca uygulama güncellendi; derleme gerekmedi).
 - Nasıl denenir: Rafım'da İzlenenler sekmesini aç, "Finduk, en yüksek puan verdiğim film hangisi?". Chromium ile durum kod parçası sahte raf ile denendi (internet yoktu); gerçek telefon/robot denenmedi.
+
+## 2026-12-14
+- Yeni komutlar (Sesli Sinema Düellosu): `yarisma|basla` (açık filmle yarışmayı açıp başlatır), `yarisma|pas` / `yarisma|sonraki` / `yarisma|itiraz`, `yarismacevap|cevap`. `kapat` yarışmayı mikrofon ve sesle birlikte kapatır. Durumda soru, sıra, skor ve sonuç bildirilir (cevap ancak cevaplandıktan sonra).
+- Robot tarafı: yalnızca KISILIK komut cümlesi ve sinemaMi (55 → 59: yarisma, duello, cevabim, sonraki soru; döngü 59). Süslü parantez farkı değişmedi.
+- Nasıl denenir: bir film açıkken "Finduk, sinema yarışmasını başlat", sonra "Cevabım Christopher Nolan", "Sonraki soru". Chromium + sahte sorularla denendi (internet yoktu); gerçek telefon mikrofonu ve robot denenmedi.
+- Not: 13 Aralık Pazar için büyük güncelleme kaydı yok.
