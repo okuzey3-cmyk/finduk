@@ -194,3 +194,9 @@
 - Robot tarafı: yalnızca KISILIK komut cümlesi ve sinemaMi (55 → 59: yarisma, duello, cevabim, sonraki soru; döngü 59). Süslü parantez farkı değişmedi.
 - Nasıl denenir: bir film açıkken "Finduk, sinema yarışmasını başlat", sonra "Cevabım Christopher Nolan", "Sonraki soru". Chromium + sahte sorularla denendi (internet yoktu); gerçek telefon mikrofonu ve robot denenmedi.
 - Not: 13 Aralık Pazar için büyük güncelleme kaydı yok.
+
+## 2026-12-15
+- Yeni komut: `kadifebuton|1` / `kadifebuton|pasaport` (Kadife'nin mesajının altındaki açma düğmesine basar: film gecesi menüsü, Pasaport, Günlük, Biz, Yıl Hikâyem, ajanda, eşleştirme). Durumda bu düğmeler numaralı bildirilir; gönderme, takvim, yedek düğmeleri listede yok. `dugme` artık "oylat" (WhatsApp oylaması) düğmesine de basamaz.
+- Robot tarafı: yalnızca KISILIK komut cümlesi (sinemaMi aynı; "kadife" zaten var). Süslü parantez farkı değişmedi (6).
+- Nasıl denenir: Kadife'ye pasaportunu sor, düğme çıkınca "Finduk, Kadife'nin düğmesine bas, pasaportu aç". Gerçek Chromium + sahte düğmelerle denendi (internet yoktu); gerçek telefon/robot denenmedi.
+- Not: 13 Aralık Pazar büyük güncellemesi yapılmamıştı; bir sonraki 20 Aralık Pazar.
