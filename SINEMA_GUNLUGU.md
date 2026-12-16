@@ -200,3 +200,8 @@
 - Robot tarafı: yalnızca KISILIK komut cümlesi (sinemaMi aynı; "kadife" zaten var). Süslü parantez farkı değişmedi (6).
 - Nasıl denenir: Kadife'ye pasaportunu sor, düğme çıkınca "Finduk, Kadife'nin düğmesine bas, pasaportu aç". Gerçek Chromium + sahte düğmelerle denendi (internet yoktu); gerçek telefon/robot denenmedi.
 - Not: 13 Aralık Pazar büyük güncellemesi yapılmamıştı; bir sonraki 20 Aralık Pazar.
+
+## 2026-12-16
+- Sağlamlaştırma: `profil` komutu artık yalnızca "Demet" ya da "Oğuzhan" ile profil değiştirir; boş ya da tanınmayan ad yazılırsa (örn. yanlış duyulan isim) eskiden hep Demet'e dönerdi, şimdi değişmez ve "Hangi profil?" uyarısı çıkar. Durumda profil adının yanına komutun nasıl kullanılacağı eklendi (okuma; veriye dokunulmaz).
+- Robot tarafı: değişiklik yok (derleme gerekmedi).
+- Nasıl denenir: "Finduk, profili Oğuzhan yap" ve "Finduk, profili Ahmet yap" (ikincisinde profil değişmemeli). Yalnızca sözdizimi node ile denendi (internet/telefon yok); gerçek telefon/robot denenmedi.
