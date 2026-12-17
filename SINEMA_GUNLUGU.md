@@ -205,3 +205,8 @@
 - Sağlamlaştırma: `profil` komutu artık yalnızca "Demet" ya da "Oğuzhan" ile profil değiştirir; boş ya da tanınmayan ad yazılırsa (örn. yanlış duyulan isim) eskiden hep Demet'e dönerdi, şimdi değişmez ve "Hangi profil?" uyarısı çıkar. Durumda profil adının yanına komutun nasıl kullanılacağı eklendi (okuma; veriye dokunulmaz).
 - Robot tarafı: değişiklik yok (derleme gerekmedi).
 - Nasıl denenir: "Finduk, profili Oğuzhan yap" ve "Finduk, profili Ahmet yap" (ikincisinde profil değişmemeli). Yalnızca sözdizimi node ile denendi (internet/telefon yok); gerçek telefon/robot denenmedi.
+
+## 2026-12-17
+- Sağlamlaştırma: Kadife cevap yazarken gelen `kadife|...` komutu artık sessizce kaybolmaz ve metin kutusundaki yarım yazıyı ezmez; ekranda "Kadife henüz cevap yazıyor" uyarısı çıkar. Boş `kadife|` hiçbir şey göndermez. Durum bilgisine "Kadife şu an cevap hazırlıyor, yeni komut şimdi gönderilmez" eklendi (okuma; veriye dokunulmaz).
+- Robot tarafı: değişiklik yok (derleme gerekmedi).
+- Nasıl denenir: Kadife'ye uzun bir soru sor, cevap gelirken "Finduk, Kadife'ye şunu sor..." de; uyarı çıkmalı, cevap bitince tekrar söyleyince gitmeli. Chromium + sahte ntfy ve sahte "yazıyor" satırıyla denendi; gerçek telefon/robot denenmedi.
