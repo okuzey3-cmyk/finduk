@@ -210,3 +210,8 @@
 - Sağlamlaştırma: Kadife cevap yazarken gelen `kadife|...` komutu artık sessizce kaybolmaz ve metin kutusundaki yarım yazıyı ezmez; ekranda "Kadife henüz cevap yazıyor" uyarısı çıkar. Boş `kadife|` hiçbir şey göndermez. Durum bilgisine "Kadife şu an cevap hazırlıyor, yeni komut şimdi gönderilmez" eklendi (okuma; veriye dokunulmaz).
 - Robot tarafı: değişiklik yok (derleme gerekmedi).
 - Nasıl denenir: Kadife'ye uzun bir soru sor, cevap gelirken "Finduk, Kadife'ye şunu sor..." de; uyarı çıkmalı, cevap bitince tekrar söyleyince gitmeli. Chromium + sahte ntfy ve sahte "yazıyor" satırıyla denendi; gerçek telefon/robot denenmedi.
+
+## 2026-12-18
+- Sağlamlaştırma: `raf|izlenecekler` (ya da "izlenecek listem") eskiden yanlışlıkla İzlenenler sekmesini açıyordu; artık İzleyeceklerim açılır. `raf|izlenen/izledim` İzlenenler, `raf|favori` Favoriler. Durum metnine Rafım sekme komutlarının nasıl kullanılacağı eklendi (okuma; veriye dokunulmaz).
+- Robot tarafı: değişiklik yok (derleme gerekmedi).
+- Nasıl denenir: "Finduk, izleyeceklerim listemi aç", sonra "Finduk, izlediklerimi göster". Yalnızca sözdizimi ve seçim mantığı node ile denendi (internet/telefon yok); gerçek telefon/robot denenmedi.
