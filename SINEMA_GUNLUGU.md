@@ -215,3 +215,8 @@
 - Sağlamlaştırma: `raf|izlenecekler` (ya da "izlenecek listem") eskiden yanlışlıkla İzlenenler sekmesini açıyordu; artık İzleyeceklerim açılır. `raf|izlenen/izledim` İzlenenler, `raf|favori` Favoriler. Durum metnine Rafım sekme komutlarının nasıl kullanılacağı eklendi (okuma; veriye dokunulmaz).
 - Robot tarafı: değişiklik yok (derleme gerekmedi).
 - Nasıl denenir: "Finduk, izleyeceklerim listemi aç", sonra "Finduk, izlediklerimi göster". Yalnızca sözdizimi ve seçim mantığı node ile denendi (internet/telefon yok); gerçek telefon/robot denenmedi.
+
+## 2026-12-19
+- Sağlamlaştırma: `filtre` komutu eskiden tanınmayan alan ya da seçenek (örn. yanlış duyulan "süre=uzaylı") olunca bunu sessizce atlayıp kalanını uyguluyordu; şimdi ekranda "Filtrede bulunamadı: ..." uyarısı çıkar ve bu uyarı durum metniyle Finduk'a bildirilir (Finduk "şunu bulamadım" diyebilir). Veriye dokunulmaz.
+- Robot tarafı: değişiklik yok (derleme gerekmedi).
+- Nasıl denenir: "Finduk, bilim kurgu filmleri filtrele, süreyi uzaylı yap" (tür uygulanır, uyarı çıkar). Chromium + sahte ntfy ile denendi (internet yoktu); gerçek telefon/robot denenmedi.
