@@ -220,3 +220,9 @@
 - Sağlamlaştırma: `filtre` komutu eskiden tanınmayan alan ya da seçenek (örn. yanlış duyulan "süre=uzaylı") olunca bunu sessizce atlayıp kalanını uyguluyordu; şimdi ekranda "Filtrede bulunamadı: ..." uyarısı çıkar ve bu uyarı durum metniyle Finduk'a bildirilir (Finduk "şunu bulamadım" diyebilir). Veriye dokunulmaz.
 - Robot tarafı: değişiklik yok (derleme gerekmedi).
 - Nasıl denenir: "Finduk, bilim kurgu filmleri filtrele, süreyi uzaylı yap" (tür uygulanır, uyarı çıkar). Chromium + sahte ntfy ile denendi (internet yoktu); gerçek telefon/robot denenmedi.
+
+## 2026-12-21
+- Televizyon düzeltmesi: TV'de "bilet" deyince çıkan üç mühürlü zarfı Finduk açamıyordu; artık `zarfac|1` / `|2` / `|3` açar (`sec|N` de aynı işi yapar). Zarflar kapalıyken içindeki film adları artık Finduk'a gitmiyor.
+- Robot tarafı: yalnızca KISILIK cümlesi (sinemaMi aynı, 59 kelime). Süslü parantez farkı değişmedi.
+- Nasıl denenir: televizyonda Sinema Odası açıkken "Finduk, bilet çek", sonra "İkinci zarfı aç". Chromium'da TV modu ve telefon modu sahte film verisiyle denendi (internet yoktu); gerçek TV, telefon ve robot denenmedi.
+- Not: 20 Aralık Pazar büyük güncellemesi için günlükte kayıt yok; bir sonraki 27 Aralık Pazar.
