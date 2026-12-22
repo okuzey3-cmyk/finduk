@@ -226,3 +226,9 @@
 - Robot tarafı: yalnızca KISILIK cümlesi (sinemaMi aynı, 59 kelime). Süslü parantez farkı değişmedi.
 - Nasıl denenir: televizyonda Sinema Odası açıkken "Finduk, bilet çek", sonra "İkinci zarfı aç". Chromium'da TV modu ve telefon modu sahte film verisiyle denendi (internet yoktu); gerçek TV, telefon ve robot denenmedi.
 - Not: 20 Aralık Pazar büyük güncellemesi için günlükte kayıt yok; bir sonraki 27 Aralık Pazar.
+
+## 2026-12-22
+- Sağlamlaştırma: `puanla` komutu eskiden yanlış duyulan puanda (örn. "puanla|çok güzel") ya da açık yapım yokken puansız bir "izlendi" kaydı oluşturabiliyordu; şimdi ekranda "Puanı anlayamadım" / "Önce bir yapım aç" uyarısı çıkar ve hiçbir şey kaydedilmez. Durum metnine bilet açıkken puanlama ipucu eklendi (okuma).
+- Robot tarafı: değişiklik yok (derleme gerekmedi; KISILIK'ta `puanla` zaten var).
+- Nasıl denenir: bir film açıkken "Finduk, bu filme 8 ver" (kaydedilir), "Finduk, puanı çok güzel yap" (uyarı, kayıt yok). Yalnızca sözdizimi ve sayfanın hatasız açılması denendi (internet yoktu); gerçek telefon/robot denenmedi.
+- Not: 27 Aralık Pazar büyük güncelleme günü.
