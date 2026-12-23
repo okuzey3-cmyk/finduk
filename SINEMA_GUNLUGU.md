@@ -232,3 +232,9 @@
 - Robot tarafı: değişiklik yok (derleme gerekmedi; KISILIK'ta `puanla` zaten var).
 - Nasıl denenir: bir film açıkken "Finduk, bu filme 8 ver" (kaydedilir), "Finduk, puanı çok güzel yap" (uyarı, kayıt yok). Yalnızca sözdizimi ve sayfanın hatasız açılması denendi (internet yoktu); gerçek telefon/robot denenmedi.
 - Not: 27 Aralık Pazar büyük güncelleme günü.
+
+## 2026-12-23
+- Sağlamlaştırma: `sec|N` şeritte olmayan numara (ya da şerit boşken) söylenince eskiden sessizce yutuluyordu; şimdi ekranda "Şeritte N yapım var, 1 ile N arası söyle" uyarısı çıkar. `sekme|...` yanlış duyulan ekran adında "Hangi ekran?" uyarısı verir; "kadife ekranı" gibi ek kelimeli söylenişler artık doğru ekranı açar. Veriye dokunulmaz.
+- Robot tarafı: değişiklik yok (derleme gerekmedi).
+- Nasıl denenir: "Finduk, onuncu filmi aç" (şeritte 6 film varsa uyarı), "Finduk, Kadife ekranına geç". Chromium + sahte ntfy ile denendi (internet yoktu); gerçek telefon/robot denenmedi.
+- Not: 27 Aralık Pazar büyük güncelleme günü.
