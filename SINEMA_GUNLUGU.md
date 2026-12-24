@@ -238,3 +238,9 @@
 - Robot tarafı: değişiklik yok (derleme gerekmedi).
 - Nasıl denenir: "Finduk, onuncu filmi aç" (şeritte 6 film varsa uyarı), "Finduk, Kadife ekranına geç". Chromium + sahte ntfy ile denendi (internet yoktu); gerçek telefon/robot denenmedi.
 - Not: 27 Aralık Pazar büyük güncelleme günü.
+
+## 2026-12-24
+- Sağlamlaştırma: `yakindasec`, `ajandaac`, `rafsec` yanlış ya da listede olmayan numara söylenince eskiden sessizce bir şey yapmıyordu; şimdi ekranda "N yapım var, 1 ile N arası söyle" ya da "liste boş" uyarısı çıkar. `sahnesec` bulunamayan kategori/şehir için "Sahnede bulunamadı: ..." der. Veriye dokunulmaz.
+- Robot tarafı: değişiklik yok (derleme gerekmedi).
+- Nasıl denenir: "Finduk, Yakında'da yirminci filmi aç" (uyarı), "Finduk, sahnede tiyatro Mars seç" (bulunamayan için uyarı). Yalnızca sözdizimi node ile denendi (internet/telefon yok); gerçek telefon/robot denenmedi.
+- Not: 27 Aralık Pazar büyük güncelleme günü.
