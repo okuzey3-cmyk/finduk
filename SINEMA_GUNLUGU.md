@@ -244,3 +244,9 @@
 - Robot tarafı: değişiklik yok (derleme gerekmedi).
 - Nasıl denenir: "Finduk, Yakında'da yirminci filmi aç" (uyarı), "Finduk, sahnede tiyatro Mars seç" (bulunamayan için uyarı). Yalnızca sözdizimi node ile denendi (internet/telefon yok); gerçek telefon/robot denenmedi.
 - Not: 27 Aralık Pazar büyük güncelleme günü.
+
+## 2026-12-25
+- Sağlamlaştırma: `ruh|...` tanınmayan bir ruh hali (yanlış duyulan kelime) için eskiden sessizce hiçbir şey yapmıyordu; şimdi ekranda "Ruh hali bulunamadı" uyarısı çıkar. Boş `ara|` komutu da "Ne arayayım?" diye sorar. Veriye dokunulmaz.
+- Robot tarafı: değişiklik yok (derleme gerekmedi).
+- Nasıl denenir: "Finduk, ruh halim uzaylı olsun" (uyarı), "Finduk, ağlamak istiyorum" (çalışır). Yalnızca sözdizimi node ile denendi (internet/telefon yok); gerçek telefon/robot denenmedi.
+- Not: 27 Aralık Pazar büyük güncelleme günü.
