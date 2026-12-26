@@ -250,3 +250,9 @@
 - Robot tarafı: değişiklik yok (derleme gerekmedi).
 - Nasıl denenir: "Finduk, ruh halim uzaylı olsun" (uyarı), "Finduk, ağlamak istiyorum" (çalışır). Yalnızca sözdizimi node ile denendi (internet/telefon yok); gerçek telefon/robot denenmedi.
 - Not: 27 Aralık Pazar büyük güncelleme günü.
+
+## 2026-12-26
+- Sağlamlaştırma: `paketsec`, `zevksec`, `benzer`, `seri`, `kisifilm`, `ovsec` listede olmayan numara söylenince eskiden sessizce hiçbir şey yapmıyordu; şimdi ekranda "N yapım var, 1 ile N arası söyle" ya da "şu an boş" uyarısı çıkar (ortak `numUyari` işlevi). Veriye dokunulmaz.
+- Robot tarafı: değişiklik yok (derleme gerekmedi).
+- Nasıl denenir: bir film açıkken "Finduk, benzer yapımlardan ellincisini aç" (uyarı), "Finduk, ikinci benzer filmi aç" (çalışır). Yalnızca sözdizimi node ile denendi (internet/telefon yok); gerçek telefon/robot denenmedi.
+- Not: 27 Aralık Pazar büyük güncelleme günü.
