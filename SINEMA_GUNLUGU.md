@@ -256,3 +256,9 @@
 - Robot tarafı: değişiklik yok (derleme gerekmedi).
 - Nasıl denenir: bir film açıkken "Finduk, benzer yapımlardan ellincisini aç" (uyarı), "Finduk, ikinci benzer filmi aç" (çalışır). Yalnızca sözdizimi node ile denendi (internet/telefon yok); gerçek telefon/robot denenmedi.
 - Not: 27 Aralık Pazar büyük güncelleme günü.
+
+## 2026-12-27 — BÜYÜK GÜNCELLEME (alışkanlıklara göre kontrol)
+- Yeni komutlar: `sonizlenen|N` (en son izlediğin N. yapımın bileti), `sonfavori|N` (son favorilerinden N.), `bekleyen|N` (İzleyeceklerim listesinde en uzun bekleyen N. yapım), `zevkbilet` (en çok izlediğin/favorilediğin türü bulur, filtreye koyar, bilet çeker; `zevkbilet|2` ikinci tür, `zevkbilet|dizi` ya da `film` sadece o kategori). Hepsi sadece okur/açar; listelere dokunmaz, yanlış numarada ekranda "N yapım var, 1 ile N arası söyle" uyarısı çıkar, liste boşsa "şu an boş" der.
+- Durum bilgisi: Alışkanlıkların bölümünde son izlenenler, son favoriler ve en uzun bekleyenler artık numaralı (komutlarla aynı sıra) ve zevkbilet ipucu eklendi. Toplam uzunluk sınırı aynı (2300).
+- Robot tarafı: yalnızca KISILIK cümlesi + sinemaMi'ye "bekleyen", "sevdigim tur" (59 → 61 kelime, döngü 61). Süslü parantez farkı değişmedi (6).
+- Nasıl denenir: "Finduk, izleyeceklerimde en uzun bekleyen filmi aç", "Finduk, en son izlediğim filmi aç", "Finduk, sevdiğim türden bir dizi bileti çek". Chromium + sahte ntfy ve sahte raf verisiyle denendi (internet yoktu, film bilgisi sahteydi); gerçek telefon/robot denenmedi.
