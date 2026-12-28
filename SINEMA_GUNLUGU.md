@@ -262,3 +262,9 @@
 - Durum bilgisi: Alışkanlıkların bölümünde son izlenenler, son favoriler ve en uzun bekleyenler artık numaralı (komutlarla aynı sıra) ve zevkbilet ipucu eklendi. Toplam uzunluk sınırı aynı (2300).
 - Robot tarafı: yalnızca KISILIK cümlesi + sinemaMi'ye "bekleyen", "sevdigim tur" (59 → 61 kelime, döngü 61). Süslü parantez farkı değişmedi (6).
 - Nasıl denenir: "Finduk, izleyeceklerimde en uzun bekleyen filmi aç", "Finduk, en son izlediğim filmi aç", "Finduk, sevdiğim türden bir dizi bileti çek". Chromium + sahte ntfy ve sahte raf verisiyle denendi (internet yoktu, film bilgisi sahteydi); gerçek telefon/robot denenmedi.
+
+## 2026-12-28
+- Durum bilgisi: Rafım ekranındayken Finduk artık sıradaki 3 rozetin ne yapılınca kazanılacağını ve pasaporttaki ülke sayısını da görüyor (sadece okuma, komut değişmedi). Böylece "hangi rozete yakınım?" gibi sorulara cevap verebilir.
+- Robot tarafı: değişiklik yok (derleme gerekmedi).
+- Nasıl denenir: Rafım ekranındayken "Finduk, hangi rozeti kazanabilirim?". Yalnızca tüm script bloklarının sözdizimi node ile denendi (internet/telefon yok); gerçek telefon/robot denenmedi.
+- Not: 3 Ocak Pazar büyük güncelleme günü (Pazar: 3 Ocak 2027).
