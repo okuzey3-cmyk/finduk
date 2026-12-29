@@ -268,3 +268,9 @@
 - Robot tarafı: değişiklik yok (derleme gerekmedi).
 - Nasıl denenir: Rafım ekranındayken "Finduk, hangi rozeti kazanabilirim?". Yalnızca tüm script bloklarının sözdizimi node ile denendi (internet/telefon yok); gerçek telefon/robot denenmedi.
 - Not: 3 Ocak Pazar büyük güncelleme günü (Pazar: 3 Ocak 2027).
+
+## 2026-12-29
+- Sağlamlaştırma: `biletci`, `oyuncu`, `kadifekart`, `kadifebuton`, `salon` (bilinmeyen salon adı) ve `rafmenu` (bilinmeyen bölüm) yanlış duyulan ad ya da listede olmayan numara için eskiden sessizce hiçbir şey yapmıyordu; şimdi ekranda "bulunamadı / N tane var, 1 ile N arası söyle" uyarısı çıkar. Veriye dokunulmaz.
+- Robot tarafı: değişiklik yok (derleme gerekmedi).
+- Nasıl denenir: "Finduk, sahnede yirminci biletçiyi aç" (uyarı), "Finduk, Rafım'da hangi bölüm yok desene" yerine "rafmenu|xyz" benzeri yanlış duyulan söz (uyarı). Yalnızca sözdizimi ve sayfanın hatasız açılması Chromium ile denendi (internet yoktu); gerçek telefon/robot denenmedi.
+- Not: 3 Ocak Pazar büyük güncelleme günü.
