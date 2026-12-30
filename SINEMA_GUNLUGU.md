@@ -274,3 +274,9 @@
 - Robot tarafı: değişiklik yok (derleme gerekmedi).
 - Nasıl denenir: "Finduk, sahnede yirminci biletçiyi aç" (uyarı), "Finduk, Rafım'da hangi bölüm yok desene" yerine "rafmenu|xyz" benzeri yanlış duyulan söz (uyarı). Yalnızca sözdizimi ve sayfanın hatasız açılması Chromium ile denendi (internet yoktu); gerçek telefon/robot denenmedi.
 - Not: 3 Ocak Pazar büyük güncelleme günü.
+
+## 2026-12-30
+- Sağlamlaştırma: `durak`, `gunlukgun`, `duello`, `atolyefilm`, `atolyemod`, `devam`, `takipac` eskiden pencere açık değilken ya da yanlış numara/ad söylenince sessizce hiçbir şey yapmıyordu; şimdi ekranda "önce pasaportu aç", "N yapım var, 1 ile N arası söyle", "Hangi bölüm?" gibi uyarılar çıkar ve durum metniyle Finduk'a bildirilir. Veriye dokunulmaz.
+- Robot tarafı: değişiklik yok (derleme gerekmedi).
+- Nasıl denenir: pasaport kapalıyken "Finduk, üçüncü durağı aç" (uyarı), "Finduk, kaldığım dizilerden ikinciyi aç" (liste boşsa uyarı). Chromium + sahte ntfy ile denendi (internet yoktu); gerçek telefon/robot denenmedi.
+- Not: 3 Ocak Pazar büyük güncelleme günü.
