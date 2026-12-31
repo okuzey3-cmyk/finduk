@@ -280,3 +280,10 @@
 - Robot tarafı: değişiklik yok (derleme gerekmedi).
 - Nasıl denenir: pasaport kapalıyken "Finduk, üçüncü durağı aç" (uyarı), "Finduk, kaldığım dizilerden ikinciyi aç" (liste boşsa uyarı). Chromium + sahte ntfy ile denendi (internet yoktu); gerçek telefon/robot denenmedi.
 - Not: 3 Ocak Pazar büyük güncelleme günü.
+
+## 2026-12-31
+- Sağlamlaştırma: `sesefekt`, `kadifeses`, `begen`, `gec`, `oyla`, `eslestir` yanlış duyulunca ya da açık eşleştirme/oylama yokken eskiden sessizce hiçbir şey yapmıyordu; şimdi ekranda "açık mı kapalı mı?", "film mi dizi mi?", "Neye oylayalım?" gibi uyarılar çıkar ve durum metniyle Finduk'a bildirilir. Veriye dokunulmaz.
+- Durum bilgisi: ses efektlerinin açık/kapalı olduğu Finduk'a bildirilir (`sesefekt|ac` / `sesefekt|kapat`).
+- Robot tarafı: değişiklik yok (derleme gerekmedi).
+- Nasıl denenir: "Finduk, ses efektlerini bir şey yap" (uyarı), "Finduk, ses efektlerini kapat" (durumda "kapalı"). Chromium + sahte ntfy ile denendi; gerçek telefon/robot denenmedi.
+- Not: 3 Ocak Pazar büyük güncelleme günü.
