@@ -287,3 +287,9 @@
 - Robot tarafı: değişiklik yok (derleme gerekmedi).
 - Nasıl denenir: "Finduk, ses efektlerini bir şey yap" (uyarı), "Finduk, ses efektlerini kapat" (durumda "kapalı"). Chromium + sahte ntfy ile denendi; gerçek telefon/robot denenmedi.
 - Not: 3 Ocak Pazar büyük güncelleme günü.
+
+## 2027-01-01
+- Sağlamlaştırma: `dugme` (ekranda o yazıda düğme yoksa, söz boşsa ya da silme/yedek/paylaşma gibi yasaklı bir sözse), `inciler` (aç/kapat dışında bir söz duyulursa) ve `izsonrasi` (yapım bileti açık değilken) eskiden sessizce hiçbir şey yapmıyordu; şimdi ekranda açıklayıcı uyarı çıkar ve durum metniyle Finduk'a bildirilir. Yasak listesi ve veriye dokunmama kuralı aynı.
+- Robot tarafı: değişiklik yok (derleme gerekmedi).
+- Nasıl denenir: "Finduk, ekranda mor ejderha yazan düğmeye bas" (uyarı), "Finduk, az bilinen incileri bir şey yap" (uyarı). Chromium + sahte ntfy ile denendi (internet yoktu); gerçek telefon/robot denenmedi.
+- Not: 3 Ocak Pazar büyük güncelleme günü.
